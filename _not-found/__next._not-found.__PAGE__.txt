@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/app-notizie-ufficio-sito/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/app-notizie-ufficio-sito/_next/static/chunks/3zt_16xndew4w.js"
+6:I[22016,["$2","$5"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/app-notizie-ufficio-sito/_next/static/chunks/1zt_b-d9ygy-i.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"flex min-h-screen flex-col items-center justify-center gap-3 px-6 text-center","children":[["$","h1",null,{"className":"text-2xl font-semibold tracking-tight","children":"Qui non c’è niente"}],["$","p",null,{"className":"text-secondario","children":"La stanza o l’agente che cerchi non esiste."}],["$","$L6",null,{"href":"/","className":"pulsante mt-3","children":"Torna alla mappa"}]]}],[["$","script","script-0",{"src":"/app-notizie-ufficio-sito/_next/static/chunks/3zt_16xndew4w.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/app-notizie-ufficio-sito/_next/static/chunks/1zt_b-d9ygy-i.css","precedence":"next"}],["$","script","script-0",{"src":"/app-notizie-ufficio-sito/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"it","className":"h-full","children":["$","body",null,{"className":"min-h-full","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"flex min-h-screen flex-col items-center justify-center gap-3 px-6 text-center","children":[["$","h1",null,{"className":"text-2xl font-semibold tracking-tight","children":"Qui non c’è niente"}],["$","p",null,{"className":"text-secondario","children":"La stanza o l’agente che cerchi non esiste."}],["$","$L6",null,{"href":"/","className":"pulsante mt-3","children":"Torna alla mappa"}]]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ufficio · App notizie"}],["$","meta","1",{"name":"description","content":"L'ufficio digitale del progetto App notizie"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/app-notizie-ufficio-sito/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","4",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"_lVQvmPnNa7PmMesGrkjG"}
+f:null
+8:300
+18:true
+8:C
+17:0
+a:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
